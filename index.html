@@ -31,6 +31,30 @@
 			overflow-wrap: anywhere;
 		}
 		.paper-funding strong { white-space: nowrap; }
+		#publications .paper-list {
+			width: 100%;
+			table-layout: fixed;
+		}
+		#publications .paper-list col:first-child { width: 200px; }
+		#publications .paper-list > tbody > tr > td {
+			width: auto !important;
+			padding: 16px 12px;
+			vertical-align: top !important;
+			overflow-wrap: anywhere;
+		}
+		#publications .paper-list img { max-width: 100%; height: auto; }
+		#mainNav + br { display: none; }
+		#publications { padding-top: 50px; }
+		@media (max-width: 640px) {
+			#publications .paper-list,
+			#publications .paper-list > tbody,
+			#publications .paper-list > tbody > tr,
+			#publications .paper-list > tbody > tr > td { display: block; }
+			#publications .paper-list colgroup { display: none; }
+			#publications .paper-list > tbody > tr > td:first-child:not([colspan]) {
+				padding-bottom: 0;
+			}
+		}
 	</style>
 	</head>
 <body id="page-top">
@@ -84,9 +108,11 @@
             </td>
           </tr>
         </tbody></table>
-        <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+		<table class="paper-list" style="border:0px;border-spacing:0px;border-collapse:separate;">
+		<colgroup><col><col></colgroup>
+		<tbody>
 	<tr>
-		<td style="padding:20px;width:100%;vertical-align:middle">
+		<td colspan="2">
 			<p><papertitle>LLM增强的室内多维语义场景图生成方法</papertitle></p>
 			刘令翔，黎施彬，史博航，张文鹏，<strong>汤圣君（通信作者）</strong><br>
 			测绘通报，2026（S1）：211-216，DOI：<a href="https://doi.org/10.13474/j.cnki.11-2246.2026.S138">10.13474/j.cnki.11-2246.2026.S138</a><br>
